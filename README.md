@@ -1,6 +1,6 @@
 # Individual Case Safety Report (ICSR) - Task 5
 
-**Name:** Komal Sharma, B.Pharm, DIPSAR
+**Name:** Komal Sharma, B.Pharm,DIPSAR
 **Role simulated:** Drug Safety Associate
 
 ## 1. ADR Identification
